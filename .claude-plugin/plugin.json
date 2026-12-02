@@ -1,0 +1,9 @@
+{
+  "name": "study-progress-bar",
+  "version": "0.1.0",
+  "description": "A study progress bar in Claude Code's status line: one notch per finished chapter, saved per course across days.",
+  "author": { "name": "lucascglu-alt" },
+  "license": "MIT",
+  "homepage": "https://github.com/lucascglu-alt/study-progress-bar",
+  "types": "./types/index.d.ts"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "study-progress-bar",
+  "owner": { "name": "lucascglu-alt" },
+  "description": "A study progress bar for Claude Code.",
+  "plugins": [{ "name": "study-progress-bar", "source": "./" }]
+}
